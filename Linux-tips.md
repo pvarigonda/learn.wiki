@@ -7,4 +7,4 @@
 `Hello`
 
 # Search files command line
-find  ./myfolder -name "*.template" |
+`find  ./myfolder -name "*.template" `
