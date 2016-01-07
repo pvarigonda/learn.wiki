@@ -5,3 +5,6 @@
 
 `$ openssl enc -base64  -d <<< SGVsbG8K`  
 `Hello`
+
+# Search files command line
+find  ./myfolder -name "*.template" |
