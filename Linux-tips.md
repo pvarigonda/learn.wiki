@@ -6,9 +6,10 @@
 `$ openssl enc -base64  -d <<< SGVsbG8K`  
 `Hello`
 
-Alternatively, you can encode and decode as follows:
+**Alternatively, you can encode and decode as follows:**
 
 `$ echo -n inputString | openssl base64`
+
 -n for avoiding new line
 remember to escape special chars with \
 
