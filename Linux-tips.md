@@ -11,7 +11,8 @@
 `$ echo -n inputString | openssl base64`
 
 -n for avoiding new line
-remember to escape special chars with \
+
+remember to escape special chars in your input with \
 
 `$ echo encodedString | openssl base4 -d`
 
