@@ -10,7 +10,7 @@
 
 `$ echo -n inputString | openssl base64`
 
--n for avoiding new line
+-n for suppress new line in output
 
 remember to escape special chars in your input with \
 
