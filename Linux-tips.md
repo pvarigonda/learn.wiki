@@ -1,4 +1,4 @@
-# How to Base64 encode and decode command line
+###  How to Base64 encode and decode command line
 
 `$ openssl enc -base64 <<< Hello`  
 `SGVsbG8K`
@@ -17,8 +17,8 @@ remember to escape special chars in your input with \
 `$ echo encodedString | openssl base4 -d`
 
 
-# Search files command line
+### Search files command line
 `find  ./myfolder -name "*.template" `
 
-# Find Red Hat Linux version
+### Find Red Hat Linux version
 `cat /etc/redhat-release`
