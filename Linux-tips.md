@@ -19,3 +19,6 @@ remember to escape special chars in your input with \
 
 # Search files command line
 `find  ./myfolder -name "*.template" `
+
+# Find Red Hat Linux version
+`cat /etc/redhat-release`
